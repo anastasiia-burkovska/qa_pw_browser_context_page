@@ -21,6 +21,12 @@ export class HomePage {
     });
   }
 
+  async clickYourFeedTab() {
+    await test.step(`Click the 'Your Feed' tab`, async () => {
+      await this.yourFeedTab.click();
+    });
+  }
+
   async clickGlobalFeedTab() {
     await test.step(`Click the 'Global Feed' link`, async () => {
       await this.globalFeedTab.click();

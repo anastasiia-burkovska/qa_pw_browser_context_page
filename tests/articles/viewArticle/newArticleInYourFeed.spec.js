@@ -28,6 +28,6 @@ test('View new articles in Your Feed after following their author', async ({
   await createArticle(page1, newArticle);
 
   await homePage.open();
-  await homePage.assertYourFeedTabIsVisible();
+  await homePage.clickYourFeedTab();
   await homePage.assertArticleIsVisible(newArticle.title);
 });

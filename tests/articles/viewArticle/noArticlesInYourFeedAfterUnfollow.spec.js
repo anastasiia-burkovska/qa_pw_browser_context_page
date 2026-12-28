@@ -23,7 +23,7 @@ test('No articles in Your Feed after unfollowing their author', async ({
   await viewArticlePage.assertUnfollowButtonIsVisible();
 
   await homePage.open();
-  await homePage.assertYourFeedTabIsVisible();
+  await homePage.clickYourFeedTab();
   await homePage.assertArticleIsVisible(articleWithoutTags.title);
 
   await viewArticlePage.open(articleWithoutTags.url);
@@ -31,6 +31,7 @@ test('No articles in Your Feed after unfollowing their author', async ({
   await viewArticlePage.assertFollowButtonIsVisible();
 
   await homePage.open();
+  await homePage.clickYourFeedTab();
   await homePage.assertNoArticlesMessageIsVisible();
   await homePage.assertArticleIsHidden(articleWithoutTags.title);
 });
