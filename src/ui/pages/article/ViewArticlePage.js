@@ -14,7 +14,7 @@ export class ViewArticlePage {
   }
 
   authorLinkInArticleHeader(username) {
-    return this.page.getByRole('link', { username }).first();
+    return this.page.getByRole('link', { name: username }).first();
   }
 
   url() {
@@ -40,7 +40,7 @@ export class ViewArticlePage {
   }
 
   async assertArticleAuthorNameIsVisible(username) {
-    await test.step(`Assert the article has correct author username`, async () => {
+    await test.step(`Assert the article has correct author name`, async () => {
       await expect(this.authorLinkInArticleHeader(username)).toBeVisible();
     });
   }

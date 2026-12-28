@@ -28,7 +28,7 @@ export class HomePage {
   }
 
   async clickGlobalFeedTab() {
-    await test.step(`Click the 'Global Feed' link`, async () => {
+    await test.step(`Click the 'Global Feed' tab`, async () => {
       await this.globalFeedTab.click();
     });
   }
